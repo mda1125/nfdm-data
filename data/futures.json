@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-01T15:24:04.035205Z",
+  "updated_at": "2026-12-01T21:16:36.850574Z",
   "trade_date": "2026-12-01",
-  "spot": 1.995,
+  "spot": 1.955,
   "count": 15,
   "data": [
     {
       "month": "2026-12",
       "label": "Dec 26",
-      "settle": 1.995,
-      "volume": 1
+      "settle": 1.955,
+      "volume": 44
     },
     {
       "month": "2027-01",
       "label": "Jan 27",
-      "settle": 1.933,
-      "volume": 1
+      "settle": 1.88,
+      "volume": 84
     },
     {
       "month": "2027-02",
       "label": "Feb 27",
-      "settle": 1.905,
-      "volume": 1
+      "settle": 1.87,
+      "volume": 41
     },
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle": 1.8665,
-      "volume": 15
+      "settle": 1.8522,
+      "volume": 10
     },
     {
       "month": "2027-04",
       "label": "Apr 27",
-      "settle": 1.853,
-      "volume": 1
+      "settle": 1.85,
+      "volume": 37
     },
     {
       "month": "2027-05",
       "label": "May 27",
-      "settle": 1.845,
-      "volume": 7
+      "settle": 1.8432,
+      "volume": 19
     },
     {
       "month": "2027-06",
       "label": "Jun 27",
-      "settle": 1.834,
-      "volume": 6
+      "settle": 1.84,
+      "volume": 9
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle": 1.83,
-      "volume": 6
+      "settle": 1.8297,
+      "volume": 3
     },
     {
       "month": "2027-08",
       "label": "Aug 27",
-      "settle": 1.82,
-      "volume": 6
+      "settle": 1.8182,
+      "volume": 2
     },
     {
       "month": "2027-09",
@@ -74,13 +74,13 @@
       "month": "2027-11",
       "label": "Nov 27",
       "settle": 1.7857,
-      "volume": 6
+      "volume": 2
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
       "settle": 1.7763,
-      "volume": 6
+      "volume": 4
     },
     {
       "month": "2028-01",
