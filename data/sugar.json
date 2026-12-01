@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-12-01T04:46:27.670756Z",
-  "current_cents_lb": 18.66,
-  "current_usd_kg": 0.4114,
+  "updated_at": "2026-12-01T13:07:48.923666Z",
+  "current_cents_lb": 18.74,
+  "current_usd_kg": 0.4131,
   "count": 1258,
   "data": [
-    {
-      "date": "2021-11-30",
-      "price_cents_lb": 18.6,
-      "price_usd_kg": 0.4101
-    },
     {
       "date": "2021-12-01",
       "price_cents_lb": 18.6,
@@ -6291,8 +6286,13 @@
     },
     {
       "date": "2026-11-30",
-      "price_cents_lb": 18.66,
-      "price_usd_kg": 0.4114
+      "price_cents_lb": 18.68,
+      "price_usd_kg": 0.4118
+    },
+    {
+      "date": "2026-12-01",
+      "price_cents_lb": 18.74,
+      "price_usd_kg": 0.4131
     }
   ]
 }
