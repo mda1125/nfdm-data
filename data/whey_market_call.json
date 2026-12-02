@@ -405,23 +405,23 @@
           "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
         },
         "nfdm_crosscheck": {
-          "price": 6.5347,
+          "price": 6.4104,
           "weight": 0.2,
-          "note": "NFDM curve prices Q2 2027 at -5.3% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
+          "note": "NFDM curve prices Q2 2027 at -7.1% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
         }
       },
       "qualitative": {
         "reallocation_active": true,
         "note": "WPC80 is moving opposite WPC34 and dry whey together -- the reallocation pattern USDA's Jun 2026 narrative described (manufacturers shift output between these off the same finite whey stream as WPC80 demand shifts). Documented, product-specific explanation, so this call leans more on WPC80's own trend and less on the generic NFDM cross-check."
       },
-      "blended": 5.0408,
+      "blended": 5.016,
       "range": {
         "low": 1.9919,
-        "high": 6.5347
+        "high": 6.4104
       }
     }
   ],
-  "updated_at": "2026-12-02T15:23:42.152265Z",
+  "updated_at": "2026-12-02T21:16:38.750182Z",
   "latest": {
     "as_of": "2026-12-02",
     "iso_week": "2026-W49",
@@ -442,19 +442,19 @@
         "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
       },
       "nfdm_crosscheck": {
-        "price": 6.5347,
+        "price": 6.4104,
         "weight": 0.2,
-        "note": "NFDM curve prices Q2 2027 at -5.3% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
+        "note": "NFDM curve prices Q2 2027 at -7.1% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
       }
     },
     "qualitative": {
       "reallocation_active": true,
       "note": "WPC80 is moving opposite WPC34 and dry whey together -- the reallocation pattern USDA's Jun 2026 narrative described (manufacturers shift output between these off the same finite whey stream as WPC80 demand shifts). Documented, product-specific explanation, so this call leans more on WPC80's own trend and less on the generic NFDM cross-check."
     },
-    "blended": 5.0408,
+    "blended": 5.016,
     "range": {
       "low": 1.9919,
-      "high": 6.5347
+      "high": 6.4104
     }
   }
 }

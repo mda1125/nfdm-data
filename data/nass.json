@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T15:23:13.871295Z",
-  "count": 766,
+  "updated_at": "2026-12-02T21:15:27.123413Z",
+  "count": 767,
   "data": [
     {
       "date": "2012-03-03",
@@ -4576,26 +4576,32 @@
     },
     {
       "date": "2026-10-31",
-      "price": 2.1164,
-      "volume": 14121605.0,
-      "final": false
+      "price": 2.1168,
+      "volume": 14074705.0,
+      "final": true
     },
     {
       "date": "2026-11-07",
-      "price": 2.0719,
-      "volume": 13673370.0,
+      "price": 2.0721,
+      "volume": 13759870.0,
       "final": false
     },
     {
       "date": "2026-11-14",
-      "price": 2.0846,
-      "volume": 19341918.0,
+      "price": 2.0852,
+      "volume": 19429918.0,
       "final": false
     },
     {
       "date": "2026-11-21",
       "price": 2.0606,
       "volume": 16921426.0,
+      "final": false
+    },
+    {
+      "date": "2026-11-28",
+      "price": 2.0333,
+      "volume": 13245725.0,
       "final": false
     }
   ]
