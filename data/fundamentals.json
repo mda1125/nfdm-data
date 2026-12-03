@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:39:51.558307Z",
+  "updated_at": "2026-12-03T21:15:43.976124Z",
   "count": 106,
   "data": [
     {
@@ -836,14 +836,17 @@
     },
     {
       "month": "2026-09",
-      "nfdm_production": 129425000.0,
-      "nfdm_stocks": 206691000.0,
-      "butter_production": 204005000.0,
+      "nfdm_production": 130327000.0,
+      "nfdm_stocks": 204135000.0,
+      "butter_production": 203417000.0,
       "butter_stocks": 297387000.0,
       "milk_production": 19403000000.0
     },
     {
       "month": "2026-10",
+      "nfdm_production": 133201000.0,
+      "nfdm_stocks": 184433000.0,
+      "butter_production": 199475000.0,
       "butter_stocks": 275427000.0,
       "milk_production": 19930000000.0
     }

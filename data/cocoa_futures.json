@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:40:32.001993Z",
+  "updated_at": "2026-12-03T21:15:52.961473Z",
   "trade_date": "2026-12-03",
   "count": 10,
   "data": [
@@ -15,63 +15,63 @@
       "label": "Mar 27",
       "settle_usd_mt": 5349.0,
       "settle_usd_lb": 2.4263,
-      "volume": 14626
+      "volume": 17579
     },
     {
       "month": "2027-05",
       "label": "May 27",
       "settle_usd_mt": 5401.0,
       "settle_usd_lb": 2.4499,
-      "volume": 5814
+      "volume": 8420
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle_usd_mt": 5440.0,
-      "settle_usd_lb": 2.4675,
-      "volume": 3280
+      "settle_usd_mt": 5437.0,
+      "settle_usd_lb": 2.4662,
+      "volume": 6653
     },
     {
       "month": "2027-09",
       "label": "Sep 27",
-      "settle_usd_mt": 5424.0,
-      "settle_usd_lb": 2.4603,
-      "volume": 2300
+      "settle_usd_mt": 5425.0,
+      "settle_usd_lb": 2.4607,
+      "volume": 3633
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
-      "settle_usd_mt": 5372.0,
-      "settle_usd_lb": 2.4367,
-      "volume": 758
+      "settle_usd_mt": 5385.0,
+      "settle_usd_lb": 2.4426,
+      "volume": 1016
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
-      "settle_usd_mt": 5352.0,
-      "settle_usd_lb": 2.4276,
-      "volume": 394
+      "settle_usd_mt": 5365.0,
+      "settle_usd_lb": 2.4335,
+      "volume": 457
     },
     {
       "month": "2028-05",
       "label": "May 28",
-      "settle_usd_mt": 5318.0,
-      "settle_usd_lb": 2.4122,
-      "volume": 338
+      "settle_usd_mt": 5326.0,
+      "settle_usd_lb": 2.4158,
+      "volume": 342
     },
     {
       "month": "2028-07",
       "label": "Jul 28",
       "settle_usd_mt": 5283.0,
       "settle_usd_lb": 2.3963,
-      "volume": 299
+      "volume": 301
     },
     {
       "month": "2028-09",
       "label": "Sep 28",
       "settle_usd_mt": 5255.0,
       "settle_usd_lb": 2.3836,
-      "volume": 162
+      "volume": 163
     }
   ]
 }
