@@ -11504,59 +11504,59 @@
     },
     {
       "trade_date": "2026-12-04",
-      "spot": 1.9427,
+      "spot": 1.95,
       "contracts": [
         {
           "month": "2026-12",
-          "settle": 1.9427
+          "settle": 1.95
         },
         {
           "month": "2027-01",
-          "settle": 1.845
+          "settle": 1.8695
         },
         {
           "month": "2027-02",
-          "settle": 1.8295
+          "settle": 1.8447
         },
         {
           "month": "2027-03",
-          "settle": 1.8155
+          "settle": 1.83
         },
         {
           "month": "2027-04",
-          "settle": 1.8093
+          "settle": 1.8095
         },
         {
           "month": "2027-05",
-          "settle": 1.7997
+          "settle": 1.81
         },
         {
           "month": "2027-06",
-          "settle": 1.7875
+          "settle": 1.8047
         },
         {
           "month": "2027-07",
-          "settle": 1.8297
+          "settle": 1.7947
         },
         {
           "month": "2027-08",
-          "settle": 1.8182
+          "settle": 1.7857
         },
         {
           "month": "2027-09",
-          "settle": 1.808
+          "settle": 1.7768
         },
         {
           "month": "2027-10",
-          "settle": 1.8
+          "settle": 1.7645
         },
         {
           "month": "2027-11",
-          "settle": 1.744
+          "settle": 1.7518
         },
         {
           "month": "2027-12",
-          "settle": 1.7355
+          "settle": 1.74
         },
         {
           "month": "2028-01",

@@ -405,23 +405,23 @@
           "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
         },
         "nfdm_crosscheck": {
-          "price": 6.389,
+          "price": 6.3978,
           "weight": 0.35,
-          "note": "NFDM curve prices Q2 2027 at -7.4% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
+          "note": "NFDM curve prices Q2 2027 at -7.3% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
         }
       },
       "qualitative": {
         "reallocation_active": false,
         "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
       },
-      "blended": 5.4929,
+      "blended": 5.496,
       "range": {
         "low": 1.9919,
-        "high": 6.389
+        "high": 6.3978
       }
     }
   ],
-  "updated_at": "2026-12-04T15:24:08.228500Z",
+  "updated_at": "2026-12-04T20:40:59.972552Z",
   "latest": {
     "as_of": "2026-12-04",
     "iso_week": "2026-W49",
@@ -442,19 +442,19 @@
         "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
       },
       "nfdm_crosscheck": {
-        "price": 6.389,
+        "price": 6.3978,
         "weight": 0.35,
-        "note": "NFDM curve prices Q2 2027 at -7.4% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
+        "note": "NFDM curve prices Q2 2027 at -7.3% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
       }
     },
     "qualitative": {
       "reallocation_active": false,
       "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
     },
-    "blended": 5.4929,
+    "blended": 5.496,
     "range": {
       "low": 1.9919,
-      "high": 6.389
+      "high": 6.3978
     }
   }
 }
