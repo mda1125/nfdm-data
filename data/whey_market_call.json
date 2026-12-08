@@ -440,7 +440,7 @@
           "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
         },
         "nfdm_crosscheck": {
-          "price": 6.4402,
+          "price": 6.4392,
           "weight": 0.35,
           "note": "NFDM curve prices Q2 2027 at -6.7% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
         }
@@ -449,14 +449,14 @@
         "reallocation_active": false,
         "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
       },
-      "blended": 5.5108,
+      "blended": 5.5105,
       "range": {
         "low": 1.9919,
-        "high": 6.4402
+        "high": 6.4392
       }
     }
   ],
-  "updated_at": "2026-12-08T13:08:23.837244Z",
+  "updated_at": "2026-12-08T15:23:59.074420Z",
   "latest": {
     "as_of": "2026-12-08",
     "iso_week": "2026-W50",
@@ -477,7 +477,7 @@
         "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
       },
       "nfdm_crosscheck": {
-        "price": 6.4402,
+        "price": 6.4392,
         "weight": 0.35,
         "note": "NFDM curve prices Q2 2027 at -6.7% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
       }
@@ -486,10 +486,10 @@
       "reallocation_active": false,
       "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
     },
-    "blended": 5.5108,
+    "blended": 5.5105,
     "range": {
       "low": 1.9919,
-      "high": 6.4402
+      "high": 6.4392
     }
   }
 }

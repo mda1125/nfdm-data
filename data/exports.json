@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:08:22.044300Z",
+  "updated_at": "2026-12-08T15:23:57.068449Z",
   "hs_code": "0402100000",
   "hs_desc": "Milk and cream in powder, fat content <= 1.5% (NFDM/SMP)",
   "unit": "lb",
@@ -8,44 +8,44 @@
       "rank": 1,
       "code": "2010",
       "name": "MEXICO",
-      "ttm_lb": 806930658,
-      "ttm_usd": 1244577864,
-      "ttm_share_pct": 56.9
+      "ttm_lb": 808317556,
+      "ttm_usd": 1291450419,
+      "ttm_share_pct": 58.1
     },
     {
       "rank": 2,
       "code": "5650",
       "name": "PHILIPPINES",
-      "ttm_lb": 155624677,
-      "ttm_usd": 215063880,
-      "ttm_share_pct": 11.0
+      "ttm_lb": 148351437,
+      "ttm_usd": 208457883,
+      "ttm_share_pct": 10.7
     },
     {
       "rank": 3,
       "code": "5600",
       "name": "INDONESIA",
-      "ttm_lb": 76588799,
-      "ttm_usd": 102359526,
+      "ttm_lb": 75795241,
+      "ttm_usd": 103149875,
       "ttm_share_pct": 5.4
     },
     {
       "rank": 4,
       "code": "3010",
       "name": "COLOMBIA",
-      "ttm_lb": 66020274,
-      "ttm_usd": 92961937,
-      "ttm_share_pct": 4.7
+      "ttm_lb": 67020885,
+      "ttm_usd": 96663624,
+      "ttm_share_pct": 4.8
     },
     {
       "rank": 5,
       "code": "5520",
       "name": "VIETNAM",
-      "ttm_lb": 54556250,
-      "ttm_usd": 68947670,
+      "ttm_lb": 53117133,
+      "ttm_usd": 68910575,
       "ttm_share_pct": 3.8
     }
   ],
-  "count": 105,
+  "count": 106,
   "data": [
     {
       "month": "2018-01",
@@ -3300,6 +3300,37 @@
       "rest_of_world": {
         "volume_lb": 20212472,
         "value_usd": 32825142
+      }
+    },
+    {
+      "month": "2026-10",
+      "total_lb": 109558481,
+      "total_usd": 197597262,
+      "countries": {
+        "MEXICO": {
+          "volume_lb": 72681495,
+          "value_usd": 135476978
+        },
+        "PHILIPPINES": {
+          "volume_lb": 7429763,
+          "value_usd": 13134126
+        },
+        "INDONESIA": {
+          "volume_lb": 4206616,
+          "value_usd": 7132400
+        },
+        "COLOMBIA": {
+          "volume_lb": 5709580,
+          "value_usd": 9747660
+        },
+        "VIETNAM": {
+          "volume_lb": 4588758,
+          "value_usd": 7313643
+        }
+      },
+      "rest_of_world": {
+        "volume_lb": 14942268,
+        "value_usd": 24792455
       }
     }
   ]
