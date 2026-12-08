@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:37:31.832790Z",
+  "updated_at": "2026-12-08T13:08:26.280752Z",
   "trade_date": "2026-12-08",
   "count": 10,
   "data": [
@@ -13,58 +13,58 @@
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle_usd_mt": 5567.0,
-      "settle_usd_lb": 2.5252,
-      "volume": 0
+      "settle_usd_mt": 5414.0,
+      "settle_usd_lb": 2.4558,
+      "volume": 7746
     },
     {
       "month": "2027-05",
       "label": "May 27",
-      "settle_usd_mt": 5622.0,
-      "settle_usd_lb": 2.5501,
-      "volume": 0
+      "settle_usd_mt": 5472.0,
+      "settle_usd_lb": 2.4821,
+      "volume": 3363
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle_usd_mt": 5668.0,
-      "settle_usd_lb": 2.571,
-      "volume": 0
+      "settle_usd_mt": 5504.0,
+      "settle_usd_lb": 2.4966,
+      "volume": 1167
     },
     {
       "month": "2027-09",
       "label": "Sep 27",
-      "settle_usd_mt": 5654.0,
-      "settle_usd_lb": 2.5646,
-      "volume": 0
+      "settle_usd_mt": 5489.0,
+      "settle_usd_lb": 2.4898,
+      "volume": 400
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
-      "settle_usd_mt": 5597.0,
-      "settle_usd_lb": 2.5388,
-      "volume": 0
+      "settle_usd_mt": 5459.0,
+      "settle_usd_lb": 2.4762,
+      "volume": 120
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
-      "settle_usd_mt": 5570.0,
-      "settle_usd_lb": 2.5265,
-      "volume": 0
+      "settle_usd_mt": 5435.0,
+      "settle_usd_lb": 2.4653,
+      "volume": 35
     },
     {
       "month": "2028-05",
       "label": "May 28",
-      "settle_usd_mt": 5521.0,
-      "settle_usd_lb": 2.5043,
-      "volume": 0
+      "settle_usd_mt": 5403.0,
+      "settle_usd_lb": 2.4508,
+      "volume": 16
     },
     {
       "month": "2028-07",
       "label": "Jul 28",
-      "settle_usd_mt": 5435.0,
-      "settle_usd_lb": 2.4653,
-      "volume": 0
+      "settle_usd_mt": 5549.0,
+      "settle_usd_lb": 2.517,
+      "volume": 4
     },
     {
       "month": "2028-09",
