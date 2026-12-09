@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:27:55.639885Z",
+  "generated_at": "2026-12-09T00:49:22.949573Z",
   "sources": [
     {
       "key": "cme",
@@ -44,8 +44,8 @@
     {
       "key": "futures",
       "label": "NFDM futures curve",
-      "latest_date": "2026-12-08",
-      "age_days": 1.0,
+      "latest_date": "2026-12-09",
+      "age_days": 0.0,
       "expected_fresh_days": 4,
       "expected_stale_days": 7,
       "fetch_ok_this_run": true,

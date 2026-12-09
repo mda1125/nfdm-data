@@ -421,75 +421,75 @@
       }
     },
     {
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "iso_week": "2026-W50",
       "product": "WPC80",
       "target_quarter": "2027-Q2",
       "target_label": "Q2 2027",
-      "weeks_out": 23,
+      "weeks_out": 22,
       "current_price": 6.9,
       "methods": {
         "naive": {
-          "price": 1.9919,
+          "price": 2.1025,
           "weight": 0.1,
-          "note": "Straight-line extrapolation of the observed weekly move (-5.26%/wk) held constant for all 23 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
+          "note": "Straight-line extrapolation of the observed weekly move (-5.26%/wk) held constant for all 22 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
         },
         "dampened": {
           "price": 5.5592,
           "weight": 0.55,
-          "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
+          "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (18 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
         },
         "nfdm_crosscheck": {
-          "price": 6.4324,
+          "price": 6.3844,
           "weight": 0.35,
-          "note": "NFDM curve prices Q2 2027 at -6.8% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
+          "note": "NFDM curve prices Q2 2027 at -7.5% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
         }
       },
       "qualitative": {
         "reallocation_active": false,
         "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
       },
-      "blended": 5.5081,
+      "blended": 5.5023,
       "range": {
-        "low": 1.9919,
-        "high": 6.4324
+        "low": 2.1025,
+        "high": 6.3844
       }
     }
   ],
-  "updated_at": "2026-12-08T23:27:53.854634Z",
+  "updated_at": "2026-12-09T00:49:17.614660Z",
   "latest": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "iso_week": "2026-W50",
     "product": "WPC80",
     "target_quarter": "2027-Q2",
     "target_label": "Q2 2027",
-    "weeks_out": 23,
+    "weeks_out": 22,
     "current_price": 6.9,
     "methods": {
       "naive": {
-        "price": 1.9919,
+        "price": 2.1025,
         "weight": 0.1,
-        "note": "Straight-line extrapolation of the observed weekly move (-5.26%/wk) held constant for all 23 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
+        "note": "Straight-line extrapolation of the observed weekly move (-5.26%/wk) held constant for all 22 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
       },
       "dampened": {
         "price": 5.5592,
         "weight": 0.55,
-        "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (19 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
+        "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (18 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
       },
       "nfdm_crosscheck": {
-        "price": 6.4324,
+        "price": 6.3844,
         "weight": 0.35,
-        "note": "NFDM curve prices Q2 2027 at -6.8% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
+        "note": "NFDM curve prices Q2 2027 at -7.5% vs current spot; applying that same move to WPC80's current price as a dairy-complex cross-check (loose proxy -- different raw stream than NFDM)."
       }
     },
     "qualitative": {
       "reallocation_active": false,
       "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
     },
-    "blended": 5.5081,
+    "blended": 5.5023,
     "range": {
-      "low": 1.9919,
-      "high": 6.4324
+      "low": 2.1025,
+      "high": 6.3844
     }
   }
 }
