@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-12-10T02:51:17.054793Z",
+  "updated_at": "2026-12-10T05:06:00.158015Z",
   "current_usd_mt": 5403.0,
   "current_usd_lb": 2.4508,
-  "count": 1257,
+  "count": 1256,
   "data": [
-    {
-      "date": "2021-12-09",
-      "price_usd_mt": 2447.0,
-      "price_usd_lb": 1.1099
-    },
     {
       "date": "2021-12-10",
       "price_usd_mt": 2462.0,
@@ -6286,8 +6281,8 @@
     },
     {
       "date": "2026-12-09",
-      "price_usd_mt": 5403.0,
-      "price_usd_lb": 2.4508
+      "price_usd_mt": 5349.0,
+      "price_usd_lb": 2.4263
     }
   ]
 }
