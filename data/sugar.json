@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T15:24:07.792230Z",
-  "current_cents_lb": 17.63,
-  "current_usd_kg": 0.3887,
+  "updated_at": "2026-12-11T21:16:26.678281Z",
+  "current_cents_lb": 17.53,
+  "current_usd_kg": 0.3865,
   "count": 1258,
   "data": [
     {
@@ -6291,8 +6291,8 @@
     },
     {
       "date": "2026-12-11",
-      "price_cents_lb": 17.63,
-      "price_usd_kg": 0.3887
+      "price_cents_lb": 17.53,
+      "price_usd_kg": 0.3865
     }
   ]
 }
