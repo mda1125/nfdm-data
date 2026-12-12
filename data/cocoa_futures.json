@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:45:03.491311Z",
+  "updated_at": "2026-12-12T07:07:02.026393Z",
   "trade_date": "2026-12-12",
   "count": 10,
   "data": [
@@ -57,7 +57,7 @@
       "label": "May 28",
       "settle_usd_mt": 5157.0,
       "settle_usd_lb": 2.3392,
-      "volume": 12
+      "volume": 17
     },
     {
       "month": "2028-07",
