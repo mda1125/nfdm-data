@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:10:05.235934Z",
+  "updated_at": "2026-12-14T15:24:41.825707Z",
   "trade_date": "2026-12-14",
   "count": 10,
   "data": [
@@ -13,58 +13,58 @@
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle_usd_mt": 5216.0,
-      "settle_usd_lb": 2.3659,
-      "volume": 5063
+      "settle_usd_mt": 5257.0,
+      "settle_usd_lb": 2.3845,
+      "volume": 8824
     },
     {
       "month": "2027-05",
       "label": "May 27",
-      "settle_usd_mt": 5260.0,
-      "settle_usd_lb": 2.3859,
-      "volume": 2015
+      "settle_usd_mt": 5299.0,
+      "settle_usd_lb": 2.4036,
+      "volume": 3327
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle_usd_mt": 5288.0,
-      "settle_usd_lb": 2.3986,
-      "volume": 994
+      "settle_usd_mt": 5328.0,
+      "settle_usd_lb": 2.4167,
+      "volume": 1758
     },
     {
       "month": "2027-09",
       "label": "Sep 27",
-      "settle_usd_mt": 5279.0,
-      "settle_usd_lb": 2.3945,
-      "volume": 467
+      "settle_usd_mt": 5305.0,
+      "settle_usd_lb": 2.4063,
+      "volume": 690
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
       "settle_usd_mt": 5266.0,
       "settle_usd_lb": 2.3886,
-      "volume": 228
+      "volume": 312
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
-      "settle_usd_mt": 5252.0,
-      "settle_usd_lb": 2.3823,
-      "volume": 106
+      "settle_usd_mt": 5253.0,
+      "settle_usd_lb": 2.3827,
+      "volume": 162
     },
     {
       "month": "2028-05",
       "label": "May 28",
-      "settle_usd_mt": 5173.0,
-      "settle_usd_lb": 2.3464,
-      "volume": 32
+      "settle_usd_mt": 5235.0,
+      "settle_usd_lb": 2.3746,
+      "volume": 66
     },
     {
       "month": "2028-07",
       "label": "Jul 28",
-      "settle_usd_mt": 5224.0,
-      "settle_usd_lb": 2.3696,
-      "volume": 7
+      "settle_usd_mt": 5236.0,
+      "settle_usd_lb": 2.375,
+      "volume": 9
     },
     {
       "month": "2028-09",
