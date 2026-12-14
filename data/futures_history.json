@@ -11966,39 +11966,39 @@
     },
     {
       "trade_date": "2026-12-14",
-      "spot": 1.9925,
+      "spot": 1.99,
       "contracts": [
         {
           "month": "2026-12",
-          "settle": 1.9925
+          "settle": 1.99
         },
         {
           "month": "2027-01",
-          "settle": 1.915
+          "settle": 1.8775
         },
         {
           "month": "2027-02",
-          "settle": 1.8678
+          "settle": 1.8355
         },
         {
           "month": "2027-03",
-          "settle": 1.8407
+          "settle": 1.815
         },
         {
           "month": "2027-04",
-          "settle": 1.8268
+          "settle": 1.8
         },
         {
           "month": "2027-05",
-          "settle": 1.8277
+          "settle": 1.794
         },
         {
           "month": "2027-06",
-          "settle": 1.8195
+          "settle": 1.78
         },
         {
           "month": "2027-07",
-          "settle": 1.806
+          "settle": 1.766
         },
         {
           "month": "2027-08",
