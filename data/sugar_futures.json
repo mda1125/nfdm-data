@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T21:18:20.504298Z",
-  "trade_date": "2026-12-15",
+  "updated_at": "2026-12-16T05:52:29.370810Z",
+  "trade_date": "2026-12-16",
   "count": 12,
   "data": [
     {
@@ -8,84 +8,84 @@
       "label": "Mar 27",
       "settle_cents_lb": 17.44,
       "settle_usd_kg": 0.3845,
-      "volume": 73555
+      "volume": 0
     },
     {
       "month": "2027-05",
       "label": "May 27",
       "settle_cents_lb": 16.82,
       "settle_usd_kg": 0.3708,
-      "volume": 32441
+      "volume": 0
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
       "settle_cents_lb": 16.54,
       "settle_usd_kg": 0.3646,
-      "volume": 16415
+      "volume": 0
     },
     {
       "month": "2027-10",
       "label": "Oct 27",
       "settle_cents_lb": 16.63,
       "settle_usd_kg": 0.3666,
-      "volume": 9371
+      "volume": 0
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
       "settle_cents_lb": 17.11,
       "settle_usd_kg": 0.3772,
-      "volume": 4565
+      "volume": 0
     },
     {
       "month": "2028-05",
       "label": "May 28",
       "settle_cents_lb": 16.32,
       "settle_usd_kg": 0.3598,
-      "volume": 2357
+      "volume": 0
     },
     {
       "month": "2028-07",
       "label": "Jul 28",
       "settle_cents_lb": 15.96,
       "settle_usd_kg": 0.3519,
-      "volume": 1357
+      "volume": 0
     },
     {
       "month": "2028-10",
       "label": "Oct 28",
       "settle_cents_lb": 15.97,
       "settle_usd_kg": 0.3521,
-      "volume": 1312
+      "volume": 0
     },
     {
       "month": "2029-03",
       "label": "Mar 29",
       "settle_cents_lb": 16.41,
       "settle_usd_kg": 0.3618,
-      "volume": 619
+      "volume": 0
     },
     {
       "month": "2029-05",
       "label": "May 29",
       "settle_cents_lb": 15.99,
       "settle_usd_kg": 0.3525,
-      "volume": 392
+      "volume": 0
     },
     {
       "month": "2029-07",
       "label": "Jul 29",
       "settle_cents_lb": 15.79,
       "settle_usd_kg": 0.3481,
-      "volume": 202
+      "volume": 0
     },
     {
       "month": "2029-10",
       "label": "Oct 29",
       "settle_cents_lb": 15.9,
       "settle_usd_kg": 0.3505,
-      "volume": 53
+      "volume": 0
     }
   ]
 }
