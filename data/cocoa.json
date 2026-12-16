@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T13:08:05.350872Z",
-  "current_usd_mt": 5171.0,
-  "current_usd_lb": 2.3455,
+  "updated_at": "2026-12-16T15:23:47.043088Z",
+  "current_usd_mt": 5213.0,
+  "current_usd_lb": 2.3646,
   "count": 1257,
   "data": [
     {
@@ -6286,8 +6286,8 @@
     },
     {
       "date": "2026-12-16",
-      "price_usd_mt": 5171.0,
-      "price_usd_lb": 2.3455
+      "price_usd_mt": 5213.0,
+      "price_usd_lb": 2.3646
     }
   ]
 }
