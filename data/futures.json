@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T22:14:26.804903Z",
-  "trade_date": "2026-12-16",
+  "updated_at": "2026-12-17T13:08:05.028355Z",
+  "trade_date": "2026-12-17",
   "spot": 2.005,
   "count": 15,
   "data": [
@@ -20,13 +20,13 @@
       "month": "2027-02",
       "label": "Feb 27",
       "settle": 1.822,
-      "volume": 46
+      "volume": 1
     },
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle": 1.794,
-      "volume": 68
+      "settle": 1.7932,
+      "volume": 1
     },
     {
       "month": "2027-04",
