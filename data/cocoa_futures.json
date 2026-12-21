@@ -1,63 +1,56 @@
 {
-  "updated_at": "2026-12-18T21:18:24.826202Z",
-  "trade_date": "2026-12-18",
-  "count": 10,
+  "updated_at": "2026-12-21T13:10:50.488980Z",
+  "trade_date": "2026-12-21",
+  "count": 9,
   "data": [
-    {
-      "month": "2026-12",
-      "label": "Dec 26",
-      "settle_usd_mt": 5305.0,
-      "settle_usd_lb": 2.4063,
-      "volume": 1
-    },
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle_usd_mt": 5595.0,
-      "settle_usd_lb": 2.5379,
-      "volume": 25931
+      "settle_usd_mt": 5610.0,
+      "settle_usd_lb": 2.5447,
+      "volume": 5228
     },
     {
       "month": "2027-05",
       "label": "May 27",
-      "settle_usd_mt": 5658.0,
-      "settle_usd_lb": 2.5664,
-      "volume": 15214
+      "settle_usd_mt": 5676.0,
+      "settle_usd_lb": 2.5746,
+      "volume": 4529
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle_usd_mt": 5697.0,
-      "settle_usd_lb": 2.5841,
-      "volume": 7022
+      "settle_usd_mt": 5705.0,
+      "settle_usd_lb": 2.5877,
+      "volume": 2342
     },
     {
       "month": "2027-09",
       "label": "Sep 27",
-      "settle_usd_mt": 5665.0,
-      "settle_usd_lb": 2.5696,
-      "volume": 3856
+      "settle_usd_mt": 5683.0,
+      "settle_usd_lb": 2.5778,
+      "volume": 460
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
-      "settle_usd_mt": 5590.0,
-      "settle_usd_lb": 2.5356,
-      "volume": 1916
+      "settle_usd_mt": 5610.0,
+      "settle_usd_lb": 2.5447,
+      "volume": 175
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
-      "settle_usd_mt": 5528.0,
-      "settle_usd_lb": 2.5075,
-      "volume": 1060
+      "settle_usd_mt": 5547.0,
+      "settle_usd_lb": 2.5161,
+      "volume": 77
     },
     {
       "month": "2028-05",
       "label": "May 28",
-      "settle_usd_mt": 5448.0,
-      "settle_usd_lb": 2.4712,
-      "volume": 389
+      "settle_usd_mt": 5478.0,
+      "settle_usd_lb": 2.4848,
+      "volume": 22
     },
     {
       "month": "2028-07",
