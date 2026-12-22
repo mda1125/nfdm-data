@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026-12-22T15:25:10.940208Z",
+  "updated_at": "2026-12-22T19:08:55.511522Z",
   "trade_date": "2026-12-22",
   "count": 9,
   "data": [
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle_usd_mt": 5811.0,
-      "settle_usd_lb": 2.6358,
-      "volume": 12383
+      "settle_usd_mt": 5737.0,
+      "settle_usd_lb": 2.6023,
+      "volume": 19369
     },
     {
       "month": "2027-05",
       "label": "May 27",
-      "settle_usd_mt": 5881.0,
-      "settle_usd_lb": 2.6676,
-      "volume": 9575
+      "settle_usd_mt": 5802.0,
+      "settle_usd_lb": 2.6317,
+      "volume": 14015
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle_usd_mt": 5917.0,
-      "settle_usd_lb": 2.6839,
-      "volume": 4201
+      "settle_usd_mt": 5843.0,
+      "settle_usd_lb": 2.6503,
+      "volume": 7717
     },
     {
       "month": "2027-09",
       "label": "Sep 27",
-      "settle_usd_mt": 5880.0,
-      "settle_usd_lb": 2.6671,
-      "volume": 2614
+      "settle_usd_mt": 5797.0,
+      "settle_usd_lb": 2.6295,
+      "volume": 4300
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
-      "settle_usd_mt": 5786.0,
-      "settle_usd_lb": 2.6245,
-      "volume": 1170
+      "settle_usd_mt": 5707.0,
+      "settle_usd_lb": 2.5887,
+      "volume": 1903
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
-      "settle_usd_mt": 5713.0,
-      "settle_usd_lb": 2.5914,
-      "volume": 246
+      "settle_usd_mt": 5639.0,
+      "settle_usd_lb": 2.5578,
+      "volume": 448
     },
     {
       "month": "2028-05",
       "label": "May 28",
       "settle_usd_mt": 5697.0,
       "settle_usd_lb": 2.5841,
-      "volume": 53
+      "volume": 93
     },
     {
       "month": "2028-07",
       "label": "Jul 28",
       "settle_usd_mt": 5594.0,
       "settle_usd_lb": 2.5374,
-      "volume": 13
+      "volume": 40
     },
     {
       "month": "2028-09",
       "label": "Sep 28",
       "settle_usd_mt": 5602.0,
       "settle_usd_lb": 2.541,
-      "volume": 26
+      "volume": 32
     }
   ]
 }
