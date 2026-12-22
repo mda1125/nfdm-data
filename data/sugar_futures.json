@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:08:54.476779Z",
+  "updated_at": "2026-12-22T20:28:51.655594Z",
   "trade_date": "2026-12-22",
   "count": 12,
   "data": [
@@ -29,14 +29,14 @@
       "label": "Oct 27",
       "settle_cents_lb": 16.87,
       "settle_usd_kg": 0.3719,
-      "volume": 6116
+      "volume": 6110
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
       "settle_cents_lb": 17.37,
       "settle_usd_kg": 0.3829,
-      "volume": 3047
+      "volume": 3046
     },
     {
       "month": "2028-05",
@@ -50,7 +50,7 @@
       "label": "Jul 28",
       "settle_cents_lb": 16.14,
       "settle_usd_kg": 0.3558,
-      "volume": 554
+      "volume": 573
     },
     {
       "month": "2028-10",
