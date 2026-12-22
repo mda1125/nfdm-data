@@ -12362,23 +12362,23 @@
     },
     {
       "trade_date": "2026-12-22",
-      "spot": 2.0048,
+      "spot": 2.005,
       "contracts": [
         {
           "month": "2026-12",
-          "settle": 2.0048
+          "settle": 2.005
         },
         {
           "month": "2027-01",
-          "settle": 1.91
+          "settle": 1.921
         },
         {
           "month": "2027-02",
-          "settle": 1.875
+          "settle": 1.88
         },
         {
           "month": "2027-03",
-          "settle": 1.86
+          "settle": 1.8485
         },
         {
           "month": "2027-04",
