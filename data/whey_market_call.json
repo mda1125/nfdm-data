@@ -491,23 +491,23 @@
       }
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "iso_week": "2026-W52",
       "product": "WPC80",
       "target_quarter": "2027-Q2",
       "target_label": "Q2 2027",
-      "weeks_out": 21,
+      "weeks_out": 20,
       "current_price": 6.25,
       "methods": {
         "naive": {
-          "price": 1.8581,
+          "price": 1.9686,
           "weight": 0.1,
-          "note": "Straight-line extrapolation of the observed weekly move (-5.61%/wk) held constant for all 21 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
+          "note": "Straight-line extrapolation of the observed weekly move (-5.61%/wk) held constant for all 20 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
         },
         "dampened": {
           "price": 4.9606,
           "weight": 0.55,
-          "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (17 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
+          "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (16 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
         },
         "nfdm_crosscheck": {
           "price": 5.6454,
@@ -519,32 +519,32 @@
         "reallocation_active": false,
         "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
       },
-      "blended": 4.89,
+      "blended": 4.9011,
       "range": {
-        "low": 1.8581,
+        "low": 1.9686,
         "high": 5.6454
       }
     }
   ],
-  "updated_at": "2026-12-22T21:22:11.419156Z",
+  "updated_at": "2026-12-23T13:09:06.281839Z",
   "latest": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "iso_week": "2026-W52",
     "product": "WPC80",
     "target_quarter": "2027-Q2",
     "target_label": "Q2 2027",
-    "weeks_out": 21,
+    "weeks_out": 20,
     "current_price": 6.25,
     "methods": {
       "naive": {
-        "price": 1.8581,
+        "price": 1.9686,
         "weight": 0.1,
-        "note": "Straight-line extrapolation of the observed weekly move (-5.61%/wk) held constant for all 21 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
+        "note": "Straight-line extrapolation of the observed weekly move (-5.61%/wk) held constant for all 20 weeks to Q2 2027. Treats the whole trailing move as durable -- tends to overreact when the trailing window is short."
       },
       "dampened": {
         "price": 4.9606,
         "weight": 0.55,
-        "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (17 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
+        "note": "Same weekly move applied for 4 more weeks, then held flat through Q2 2027 (16 weeks flat) -- assumes a short trend decelerates rather than continuing unchanged for months."
       },
       "nfdm_crosscheck": {
         "price": 5.6454,
@@ -556,9 +556,9 @@
       "reallocation_active": false,
       "note": "No reallocation pattern active this week -- no product-specific explanation for WPC80's move, so this call weighs the dampened trend and the NFDM cross-check more evenly as a hedge against noise."
     },
-    "blended": 4.89,
+    "blended": 4.9011,
     "range": {
-      "low": 1.8581,
+      "low": 1.9686,
       "high": 5.6454
     }
   }
