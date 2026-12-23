@@ -1,70 +1,70 @@
 {
-  "updated_at": "2026-12-23T15:25:02.443333Z",
+  "updated_at": "2026-12-23T18:56:36.487190Z",
   "trade_date": "2026-12-23",
   "count": 9,
   "data": [
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle_usd_mt": 5728.0,
-      "settle_usd_lb": 2.5982,
-      "volume": 11069
+      "settle_usd_mt": 5743.0,
+      "settle_usd_lb": 2.605,
+      "volume": 17057
     },
     {
       "month": "2027-05",
       "label": "May 27",
-      "settle_usd_mt": 5798.0,
-      "settle_usd_lb": 2.6299,
-      "volume": 6743
+      "settle_usd_mt": 5812.0,
+      "settle_usd_lb": 2.6363,
+      "volume": 10452
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle_usd_mt": 5837.0,
-      "settle_usd_lb": 2.6476,
-      "volume": 3913
+      "settle_usd_mt": 5861.0,
+      "settle_usd_lb": 2.6585,
+      "volume": 6116
     },
     {
       "month": "2027-09",
       "label": "Sep 27",
-      "settle_usd_mt": 5807.0,
-      "settle_usd_lb": 2.634,
-      "volume": 2156
+      "settle_usd_mt": 5825.0,
+      "settle_usd_lb": 2.6422,
+      "volume": 3637
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
-      "settle_usd_mt": 5706.0,
-      "settle_usd_lb": 2.5882,
-      "volume": 1076
+      "settle_usd_mt": 5734.0,
+      "settle_usd_lb": 2.6009,
+      "volume": 1653
     },
     {
       "month": "2028-03",
       "label": "Mar 28",
-      "settle_usd_mt": 5651.0,
-      "settle_usd_lb": 2.5633,
-      "volume": 503
+      "settle_usd_mt": 5655.0,
+      "settle_usd_lb": 2.5651,
+      "volume": 866
     },
     {
       "month": "2028-05",
       "label": "May 28",
-      "settle_usd_mt": 5676.0,
-      "settle_usd_lb": 2.5746,
-      "volume": 39
+      "settle_usd_mt": 5584.0,
+      "settle_usd_lb": 2.5329,
+      "volume": 148
     },
     {
       "month": "2028-07",
       "label": "Jul 28",
-      "settle_usd_mt": 5620.0,
-      "settle_usd_lb": 2.5492,
-      "volume": 4
+      "settle_usd_mt": 5532.0,
+      "settle_usd_lb": 2.5093,
+      "volume": 28
     },
     {
       "month": "2028-09",
       "label": "Sep 28",
-      "settle_usd_mt": 5532.0,
-      "settle_usd_lb": 2.5093,
-      "volume": 2
+      "settle_usd_mt": 5483.0,
+      "settle_usd_lb": 2.487,
+      "volume": 131
     }
   ]
 }
