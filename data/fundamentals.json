@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:59:40.653980Z",
+  "updated_at": "2026-12-23T21:15:44.337829Z",
   "count": 107,
   "data": [
     {
@@ -847,11 +847,12 @@
       "nfdm_production": 133201000.0,
       "nfdm_stocks": 184433000.0,
       "butter_production": 199475000.0,
-      "butter_stocks": 275427000.0,
+      "butter_stocks": 267070000.0,
       "milk_production": 19950000000.0
     },
     {
       "month": "2026-11",
+      "butter_stocks": 213322000.0,
       "milk_production": 19280000000.0
     }
   ]
