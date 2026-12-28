@@ -1,86 +1,86 @@
 {
-  "updated_at": "2026-12-25T19:56:20.022937Z",
-  "trade_date": "2026-12-25",
-  "spot": 2.0075,
+  "updated_at": "2026-12-28T22:18:59.761646Z",
+  "trade_date": "2026-12-28",
+  "spot": 2.0078,
   "count": 15,
   "data": [
     {
       "month": "2026-12",
       "label": "Dec 26",
-      "settle": 2.0075,
-      "volume": 5
+      "settle": 2.0078,
+      "volume": 6
     },
     {
       "month": "2027-01",
       "label": "Jan 27",
-      "settle": 1.9112,
+      "settle": 1.9372,
       "volume": 7
     },
     {
       "month": "2027-02",
       "label": "Feb 27",
-      "settle": 1.8695,
-      "volume": 32
+      "settle": 1.9,
+      "volume": 31
     },
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle": 1.8605,
+      "settle": 1.875,
       "volume": 43
     },
     {
       "month": "2027-04",
       "label": "Apr 27",
-      "settle": 1.8297,
-      "volume": 6
+      "settle": 1.85,
+      "volume": 19
     },
     {
       "month": "2027-05",
       "label": "May 27",
       "settle": 1.815,
-      "volume": 1
+      "volume": 2
     },
     {
       "month": "2027-06",
       "label": "Jun 27",
       "settle": 1.79,
-      "volume": 4
+      "volume": 2
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle": 1.77,
-      "volume": 1
+      "settle": 1.785,
+      "volume": 4
     },
     {
       "month": "2027-08",
       "label": "Aug 27",
       "settle": 1.76,
-      "volume": 1
+      "volume": 2
     },
     {
       "month": "2027-09",
       "label": "Sep 27",
       "settle": 1.7525,
-      "volume": 1
+      "volume": 2
     },
     {
       "month": "2027-10",
       "label": "Oct 27",
       "settle": 1.714,
-      "volume": 1
+      "volume": 2
     },
     {
       "month": "2027-11",
       "label": "Nov 27",
       "settle": 1.71,
-      "volume": 1
+      "volume": 2
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
       "settle": 1.7243,
-      "volume": 1
+      "volume": 2
     },
     {
       "month": "2028-01",
