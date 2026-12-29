@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-28T23:52:29.233220Z",
-  "trade_date": "2026-12-28",
-  "spot": 2.0078,
+  "updated_at": "2026-12-29T19:52:29.679109Z",
+  "trade_date": "2026-12-29",
+  "spot": 2.0147,
   "count": 15,
   "data": [
     {
       "month": "2026-12",
       "label": "Dec 26",
-      "settle": 2.0078,
-      "volume": 6
+      "settle": 2.0147,
+      "volume": 1
     },
     {
       "month": "2027-01",
       "label": "Jan 27",
-      "settle": 1.9372,
-      "volume": 7
+      "settle": 1.9543,
+      "volume": 12
     },
     {
       "month": "2027-02",
       "label": "Feb 27",
-      "settle": 1.9,
-      "volume": 31
+      "settle": 1.911,
+      "volume": 67
     },
     {
       "month": "2027-03",
       "label": "Mar 27",
-      "settle": 1.875,
-      "volume": 43
+      "settle": 1.88,
+      "volume": 45
     },
     {
       "month": "2027-04",
       "label": "Apr 27",
-      "settle": 1.85,
-      "volume": 19
+      "settle": 1.8535,
+      "volume": 13
     },
     {
       "month": "2027-05",
       "label": "May 27",
-      "settle": 1.815,
-      "volume": 2
+      "settle": 1.83,
+      "volume": 9
     },
     {
       "month": "2027-06",
       "label": "Jun 27",
-      "settle": 1.79,
-      "volume": 2
+      "settle": 1.81,
+      "volume": 7
     },
     {
       "month": "2027-07",
       "label": "Jul 27",
-      "settle": 1.785,
-      "volume": 4
+      "settle": 1.79,
+      "volume": 5
     },
     {
       "month": "2027-08",
       "label": "Aug 27",
-      "settle": 1.76,
-      "volume": 2
+      "settle": 1.774,
+      "volume": 8
     },
     {
       "month": "2027-09",
@@ -67,20 +67,20 @@
     {
       "month": "2027-10",
       "label": "Oct 27",
-      "settle": 1.714,
-      "volume": 2
+      "settle": 1.74,
+      "volume": 3
     },
     {
       "month": "2027-11",
       "label": "Nov 27",
       "settle": 1.71,
-      "volume": 2
+      "volume": 1
     },
     {
       "month": "2027-12",
       "label": "Dec 27",
       "settle": 1.7243,
-      "volume": 2
+      "volume": 1
     },
     {
       "month": "2028-01",
