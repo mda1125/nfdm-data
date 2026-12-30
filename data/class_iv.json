@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T21:16:37.598331Z",
-  "count": 177,
+  "updated_at": "2026-12-30T23:36:58.882582Z",
+  "count": 178,
   "data": [
     {
       "date": "2012-03-24",
@@ -1948,6 +1948,17 @@
       "butterfat": 1.346,
       "nfdm_avg": 2.0649,
       "butter_avg": 1.3387
+    },
+    {
+      "date": "2026-12-26",
+      "month": "Dec",
+      "year": 2026,
+      "announced": 20.33,
+      "implied": 20.67,
+      "skim": 16.4,
+      "butterfat": 1.2866,
+      "nfdm_avg": 2.0205,
+      "butter_avg": 1.2896
     }
   ]
 }
